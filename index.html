@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VITA English · 사직동 성인 영어회화</title>
+<meta name="description" content="사직동 성인 영어회화 소그룹. 직접 만든 4단계 교재로 말하는 연습 위주 수업.">
+<meta property="og:title" content="VITA English · 사직동 성인 영어회화">
+<meta property="og:description" content="반별 최대 4명, 직접 만든 4단계 교재로 말하는 연습 위주 수업">
+<meta property="og:image" content="https://dudgn3821-netizen.github.io/vita-english/img/book_photo.jpg">
+<meta property="og:url" content="https://dudgn3821-netizen.github.io/vita-english/">
+<meta property="og:type" content="website">
+<style>
+@font-face{font-family:"Cormorant";font-weight:500;src:url("https://cdn.jsdelivr.net/npm/@fontsource/cormorant@5.0.13/files/cormorant-latin-500-normal.woff2") format("woff2")}
+:root{--coral:#D9776B;--coral-soft:#FBEDEA;--charcoal:#3A3A3A;--ink:#111;--cream:#FDF5EA;--gray:#6b6b6b;--line:#ececec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* 위 메뉴 */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:60px}
+.logo{font-family:"Cormorant",serif;font-size:24px;letter-spacing:6px;color:var(--charcoal);text-decoration:none;white-space:nowrap}
+.menu{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{text-decoration:none;font-size:15px;font-weight:600;color:#444;padding:8px 11px;border-radius:8px;white-space:nowrap}
+.menu a:hover{background:var(--coral-soft);color:var(--coral)}
+.menu a.cta{background:var(--coral);color:#fff}
+
+/* 첫 화면 */
+.hero{background:var(--cream);padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.kick{display:inline-block;font-size:14px;font-weight:700;color:var(--coral);background:#fff;border:1px solid #f1d2cc;padding:5px 12px;border-radius:999px}
+.hero h1{font-size:40px;line-height:1.3;margin:16px 0 14px;letter-spacing:-.5px}
+.hero h1 b{color:var(--coral)}
+.hero p{font-size:17px;color:#444;margin:0 0 26px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:16px;padding:13px 20px;border-radius:10px}
+.btn.main{background:var(--coral);color:#fff}
+.btn.sub{background:#fff;border:1.5px solid var(--charcoal);color:var(--charcoal)}
+.hero img{width:100%;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.14)}
+
+/* 카테고리 카드 */
+.cats{padding:46px 0 10px}
+.cats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cat{display:block;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;transition:.15s}
+.cat:hover{border-color:var(--coral);transform:translateY(-2px)}
+.cat .ic{font-size:22px}
+.cat b{display:block;font-size:16px;margin-top:6px}
+.cat span{font-size:13.5px;color:var(--gray)}
+
+/* 섹션 공통 */
+section.sec{padding:64px 0;border-top:1px solid var(--line)}
+section.sec.alt{background:#FAFAF8}
+.label{font-size:13px;font-weight:800;letter-spacing:2px;color:var(--coral)}
+h2{font-size:30px;margin:6px 0 10px;letter-spacing:-.3px}
+.lead{font-size:16.5px;color:#444;margin:0 0 28px;max-width:720px}
+
+/* 소개 */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pt{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.pt b{display:block;font-size:17px;margin-bottom:6px}
+.pt p{margin:0;font-size:15px;color:#555}
+.pt .n{font-size:13px;font-weight:800;color:var(--coral)}
+
+/* 수업 방식 */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.step{padding:22px 20px;border-right:1px solid var(--line)}
+.step:last-child{border-right:0}
+.step .no{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;text-align:center;line-height:28px;font-size:14px}
+.step b{display:block;font-size:17px;margin:10px 0 4px}
+.step p{margin:0;font-size:14.5px;color:#555}
+.classes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.cls{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}
+.cls h3{margin:0 0 8px;font-size:19px}
+.cls ul{margin:0;padding-left:18px;font-size:15px;color:#444}
+.note{margin-top:16px;font-size:14px;color:var(--gray)}
+
+/* 교재 */
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.book{text-align:center}
+.book .cv{aspect-ratio:148/210;border-radius:6px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.12);background:#f3f3f3}
+.book .cv img{width:100%;height:100%;object-fit:cover;display:block}
+.book .cv.txt{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--charcoal);color:#fff}
+.book .cv.txt span{font-family:"Cormorant",serif;font-size:24px;letter-spacing:5px}
+.book .cv.txt small{margin-top:8px;font-size:12px;color:#ddd;letter-spacing:1px}
+.book b{display:block;margin-top:12px;font-size:16px}
+.book em{font-style:normal;font-size:12.5px;color:var(--coral);font-weight:800}
+.book p{margin:4px 0 0;font-size:13.5px;color:#555}
+.extra{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;background:#fff}
+
+/* 가격 */
+.price{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pc{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff;position:relative}
+.pc.hl{border:2px solid var(--coral)}
+.pc .tag{position:absolute;top:-12px;left:20px;background:var(--coral);color:#fff;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px}
+.pc h3{margin:0;font-size:19px}
+.pc .won{font-size:30px;font-weight:800;margin:10px 0 2px}
+.pc .won s{font-size:16px;color:#999;font-weight:500;margin-left:6px}
+.pc .per{font-size:14px;color:var(--gray)}
+.pc ul{margin:14px 0 0;padding-left:18px;font-size:15px;color:#444}
+.tt{width:100%;border-collapse:collapse;margin-top:26px;background:#fff;font-size:14.5px}
+.tt th,.tt td{border:1px solid var(--line);padding:10px;text-align:center}
+.tt th{background:#F4F4F2}
+
+/* 질문 앱 */
+.app{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.phone{max-width:280px;margin:0 auto;border:10px solid #222;border-radius:34px;background:#fff;padding:22px 18px;box-shadow:0 14px 30px rgba(0,0,0,.15)}
+.phone .lv{font-size:12px;font-weight:800;color:var(--coral)}
+.phone .q{font-size:19px;font-weight:700;margin:10px 0 18px;line-height:1.4}
+.phone .bt{background:var(--coral);color:#fff;text-align:center;border-radius:10px;padding:10px;font-weight:700;font-size:14px}
+.app ul{padding-left:18px;font-size:15.5px;color:#444}
+
+/* 위치 */
+.loc{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.map{min-height:260px;border-radius:12px;background:repeating-linear-gradient(45deg,#f4f4f2,#f4f4f2 12px,#ececea 12px,#ececea 24px);display:flex;align-items:center;justify-content:center;color:#888;font-size:15px;text-align:center}
+.info dl{margin:0;font-size:15.5px}
+.info dt{font-weight:800;margin-top:12px}
+.info dd{margin:2px 0 0;color:#444}
+
+/* 상담 */
+.contact{background:var(--charcoal);color:#fff;padding:60px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+.contact h2{color:#fff}
+.contact .tel{font-size:30px;font-weight:800;color:#F6B8AE;text-decoration:none}
+.contact p{color:#ddd;margin:8px 0 0}
+.contact .btn.sub{background:transparent;border-color:#fff;color:#fff}
+footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
+
+/* 휴대폰 */
+@media (max-width:820px){
+  .hero{padding:40px 0}
+  .hero .wrap,.classes,.price,.app,.loc,.contact .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+  .cats .grid,.books{grid-template-columns:repeat(2,1fr)}
+  .points,.flow{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:0}
+  h2{font-size:25px}
+  .nav{gap:12px}
+  .menu a{font-size:14px;padding:7px 8px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap nav">
+  <a class="logo" href="#top">VITA</a>
+  <nav class="menu">
+    <a href="#about">소개</a>
+    <a href="#method">수업 방식</a>
+    <a href="#books">교재</a>
+    <a href="#price">가격·시간표</a>
+    <a href="#app">질문 앱</a>
+    <a href="#location">위치</a>
+    <a class="cta" href="#contact">상담</a>
+  </nav>
+</div></header>
+
+<!-- 첫 화면 -->
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="kick">사직동 · 성인 영어회화 소그룹</span>
+    <h1>배운 패턴을 <b>내 문장으로</b>,<br>바로 <b>입으로</b> 말하는 수업</h1>
+    <p>성인 영어회화 수업을 하며 직접 만든 4단계 교재로 진행합니다.<br>반별 최대 4명이라 한 사람이 말하는 시간이 깁니다.</p>
+    <div class="btns">
+      <a class="btn main" href="tel:010-7744-3821">☎ 전화 상담</a>
+      <a class="btn sub" href="http://pf.kakao.com/_UxkxeNX" target="_blank" rel="noopener">카톡으로 문의</a>
+    </div>
+  </div>
+  <img src="img/book_photo.jpg" alt="VITA English 교재">
+</div></div>
+
+<!-- 카테고리 -->
+<div class="cats"><div class="wrap grid">
+  <a class="cat" href="#about"><div class="ic">👋</div><b>소개</b><span>어떤 수업인지</span></a>
+  <a class="cat" href="#method"><div class="ic">🗣️</div><b>수업 방식</b><span>그룹반 · 집중회화</span></a>
+  <a class="cat" href="#books"><div class="ic">📚</div><b>교재</b><span>직접 만든 4단계 책</span></a>
+  <a class="cat" href="#price"><div class="ic">💳</div><b>가격·시간표</b><span>반별 시간과 수강료</span></a>
+  <a class="cat" href="#app"><div class="ic">📱</div><b>질문 앱</b><span>집에서 말하기 연습</span></a>
+  <a class="cat" href="#location"><div class="ic">📍</div><b>위치</b><span>사직동</span></a>
+  <a class="cat" href="#contact"><div class="ic">☎️</div><b>상담</b><span>전화 · 문자 · 카톡</span></a>
+  <a class="cat" href="#faq"><div class="ic">❓</div><b>자주 묻는 질문</b><span>처음 오시는 분</span></a>
+</div></div>
+
+<!-- 소개 -->
+<section class="sec" id="about"><div class="wrap">
+  <div class="label">ABOUT</div>
+  <h2>문법책이 아니라, 말하기 워크북</h2>
+  <p class="lead">VITA는 "영어를 삶 속에서 실제로 말하게 한다"는 뜻입니다. 영어로 말하는 게 막히는 한국인 성인을 위해, 패턴 하나를 배우면 바로 내 문장으로 만들고 실제 대화 질문에 대답하는 연습을 합니다.</p>
+  <div class="points">
+    <div class="pt"><span class="n">01</span><b>소수 정원</b><p>반별 최대 4명. 짝을 지어 말하는 시간이 수업의 대부분입니다.</p></div>
+    <div class="pt"><span class="n">02</span><b>레벨별 반</b><p>Beginner부터 Premium까지 4단계. 상담 때 간단한 영어 질문으로 레벨을 확인합니다.</p></div>
+    <div class="pt"><span class="n">03</span><b>성인 전용</b><p>직장인 · 대학생 등 성인만 받습니다. 예문도 직장 · 여행 · 약속 같은 어른의 일상입니다.</p></div>
+  </div>
+</div></section>
+
+<!-- 수업 방식 -->
+<section class="sec alt" id="method"><div class="wrap">
+  <div class="label">METHOD</div>
+  <h2>수업은 이렇게 진행돼요</h2>
+  <p class="lead">한 번의 수업에서 패턴을 배우고, 내 문장으로 바꾸고, 실제 대화로 써 봅니다.</p>
+  <div class="flow">
+    <div class="step"><span class="no">1</span><b>패턴 익히기</b><p>오늘의 패턴과 예문을 소리 내어 익힙니다. 원어민이 실제로 쓰는 구어체로 배웁니다.</p></div>
+    <div class="step"><span class="no">2</span><b>내 문장 만들기</b><p>한국어 문장을 영어로 바꾸고, 내 이야기로 문장을 만들어 말합니다.</p></div>
+    <div class="step"><span class="no">3</span><b>실제 대화</b><p>짝과 질문을 주고받으며 대답합니다. 선생님이 바로 고쳐 줍니다.</p></div>
+  </div>
+  <div class="classes">
+    <div class="cls"><h3>그룹반</h3><ul><li>레벨별 반, 최대 4명</li><li>주 2회 · 회당 90분</li><li>숙제: 패턴 문장 쓰기 + 질문에 대답하는 녹음</li></ul></div>
+    <div class="cls"><h3>집중회화</h3><ul><li>선생님과 1:1, 주 1회 · 회당 2시간</li><li>내 레벨 교재로 내 속도에 맞춰 진행</li><li>요일·시간은 상담 후 정함</li></ul></div>
+  </div>
+  <p class="note">※ 숙제로 만든 예문은 VITA 표현 나눔 사이트에 올리면 AI가 바로 검토해 줍니다.</p>
+</div></section>
+
+<!-- 교재 -->
+<section class="sec" id="books"><div class="wrap">
+  <div class="label">BOOKS</div>
+  <h2>직접 만든 4단계 교재</h2>
+  <p class="lead">책 한 권을 끝내면 다음 레벨로 올라갑니다. Beginner → Novice → Intermediate → Premium 순서입니다.</p>
+  <div class="books">
+    <div class="book"><div class="cv"><img src="img/beginner_cover.jpg" alt="Beginner Pattern Book"></div><em>VOL.1</em><b>Beginner</b><p>현재·과거, 기본 질문 만들기</p></div>
+    <div class="book"><div class="cv"><img src="img/novice_cover.jpg" alt="Novice Pattern Book"></div><em>VOL.2</em><b>Novice</b><p>be going to, should, If 등 17개 패턴</p></div>
+    <div class="book"><div class="cv"><img src="img/intermediate_cover.jpg" alt="Intermediate Pattern Book"></div><em>VOL.3</em><b>Intermediate</b><p>현재완료, 가정법 등 실전 패턴</p></div>
+    <div class="book"><div class="cv"><img src="img/premium_cover.jpg" alt="Premium Pattern Book"></div><em>VOL.4</em><b>Premium</b><p>should have p.p 등 고급 패턴 24개</p></div>
+  </div>
+  <div class="extra">
+    <span class="chip">💬 Situation Conversation · 주제별 회화 30개</span>
+    <span class="chip">📗 VOCA 단어장</span>
+    <span class="chip">📘 구동사 핸드북 · 201개</span>
+  </div>
+</div></section>
+
+<!-- 가격·시간표 -->
+<section class="sec alt" id="price"><div class="wrap">
+  <div class="label">PRICE</div>
+  <h2>가격·시간표</h2>
+  <p class="lead">수강료에 공간 이용료가 포함되어 있습니다. 하루 체험 수업은 없습니다.</p>
+  <div class="price">
+    <div class="pc hl"><span class="tag">1/11 개강</span><h3>그룹반</h3>
+      <div class="won">200,000원</div><div class="per">4주 · 주 2회 · 회당 90분 (총 8회)</div>
+      <ul><li>월·수반 (1/11 시작) · 화·목반 (1/12 시작)</li><li>반별 최대 4명, 3명 이상이면 개강</li></ul></div>
+    <div class="pc"><h3>집중회화</h3>
+      <div class="won">280,000원</div><div class="per">1:1 · 4주 · 주 1회 · 회당 2시간 (총 4회)</div>
+      <ul><li>내 레벨 교재로 진행</li><li>요일·시간은 상담 후 정함</li></ul></div>
+  </div>
+  <table class="tt">
+    <tr><th>시간</th><th>월 · 수</th><th>화 · 목</th></tr>
+    <tr><td>15:00 – 16:30</td><td>Novice</td><td>Beginner</td></tr>
+    <tr><td>17:15 – 18:45</td><td>Intermediate</td><td>Novice</td></tr>
+    <tr><td>19:30 – 21:00</td><td>Beginner</td><td>Premium</td></tr>
+  </table>
+  <p class="note">※ 그룹반 시간표입니다. 예시이며 신청하신 분들의 레벨에 따라 바뀔 수 있습니다.</p>
+</div></section>
+
+<!-- 질문 앱 -->
+<section class="sec" id="app"><div class="wrap app">
+  <div>
+    <div class="label">PRACTICE APP</div>
+    <h2>집에서도 말하기 연습, 랜덤 질문 앱</h2>
+    <ul>
+      <li>내 레벨을 고르면 영어 질문이 하나씩 나옵니다</li>
+      <li>교재 PART별 패턴으로도 연습할 수 있어요</li>
+      <li>휴대폰 홈 화면에 추가해서 앱처럼 쓸 수 있어요</li>
+      <li>수강생은 💬 표현 나눔 탭에서 내가 만든 예문을 올리고 AI 검토를 받아요</li>
+    </ul>
+    <div class="btns"><a class="btn main" href="https://dudgn3821-netizen.github.io/vita-question/" target="_blank" rel="noopener">질문 앱 열어 보기 →</a></div>
+  </div>
+  <div class="phone"><div class="lv">NOVICE · 랜덤 질문</div><div class="q">What are you going to do this weekend?</div><div class="bt">다음 질문</div></div>
+</div></section>
+
+<!-- 위치 -->
+<section class="sec alt" id="location"><div class="wrap">
+  <div class="label">LOCATION</div>
+  <h2>위치</h2>
+  <div class="loc">
+    <div class="map">지도 자리<br>(정확한 주소가 정해지면 넣습니다)</div>
+    <div class="info"><dl>
+      <dt>장소</dt><dd>부산 동래구 사직동 공유오피스 회의실 (상세 주소 추가 예정)</dd>
+      <dt>가까운 역</dt><dd>3호선 사직역 (추가 예정)</dd>
+      <dt>주차</dt><dd>추가 예정</dd>
+      <dt>수업 시간</dt><dd>15:00 – 21:00 (그룹반 월 – 목 · 집중회화는 이 시간 안에서 상담 후 정함)</dd>
+    </dl></div>
+  </div>
+</div></section>
+
+<!-- 자주 묻는 질문 -->
+<section class="sec" id="faq"><div class="wrap">
+  <div class="label">FAQ</div>
+  <h2>자주 묻는 질문</h2>
+  <div class="points">
+    <div class="pt"><b>영어를 거의 못 하는데 괜찮나요?</b><p>Beginner 반은 현재·과거 기본 문장부터 시작합니다. 상담 때 레벨을 같이 확인해요.</p></div>
+    <div class="pt"><b>결석하면 어떻게 되나요?</b><p>한 달에 1번 보강해 드립니다. 같은 레벨 다른 반에 들어오시면 됩니다.</p></div>
+    <div class="pt"><b>원어민 선생님인가요?</b><p>한국인 선생님이 직접 만든 교재로 진행합니다. 한국 사람이 막히는 부분을 정확히 짚어 드려요.</p></div>
+  </div>
+</div></section>
+
+<!-- 상담 -->
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <div class="label">CONTACT</div>
+    <h2>상담 · 신청</h2>
+    <a class="tel" href="tel:010-7744-3821">☎ 010-7744-3821</a>
+    <p>받지 못하면 문자를 남겨 주세요. 수업 끝나고 연락드릴게요.<br>카톡 채널 · 당근 채팅으로도 문의할 수 있어요.</p>
+  </div>
+  <div class="btns"><a class="btn main" href="tel:010-7744-3821">전화하기</a><a class="btn sub" href="http://pf.kakao.com/_UxkxeNX" target="_blank" rel="noopener">카톡 문의</a></div>
+</div></section>
+
+<footer>© 2026 YOUNGBEOM · VITA English</footer>
+</body>
+</html>
