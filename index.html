@@ -7,7 +7,7 @@
 <meta name="description" content="사직동 성인 영어회화 소그룹. 직접 만든 4단계 교재로 말하는 연습 위주 수업.">
 <meta property="og:title" content="VITA English · 사직동 성인 영어회화">
 <meta property="og:description" content="반별 최대 4명, 직접 만든 4단계 교재로 말하는 연습 위주 수업">
-<meta property="og:image" content="https://dudgn3821-netizen.github.io/vita-english/img/book_photo.jpg">
+<meta property="og:image" content="https://dudgn3821-netizen.github.io/vita-english/img/covers_all.jpg">
 <meta property="og:url" content="https://dudgn3821-netizen.github.io/vita-english/">
 <meta property="og:type" content="website">
 <style>
@@ -40,7 +40,12 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdro
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:16px;padding:13px 20px;border-radius:10px}
 .btn.main{background:var(--coral);color:#fff}
 .btn.sub{background:#fff;border:1.5px solid var(--charcoal);color:var(--charcoal)}
-.hero img{width:100%;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.14)}
+.stack{position:relative;height:380px;width:100%}
+.stack img{position:absolute;top:0;width:46%;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.stack img:nth-child(1){left:0;top:40px;transform:rotate(-7deg)}
+.stack img:nth-child(2){left:18%;top:14px;transform:rotate(-2deg)}
+.stack img:nth-child(3){left:36%;top:14px;transform:rotate(3deg)}
+.stack img:nth-child(4){left:54%;top:40px;transform:rotate(8deg)}
 
 /* 카테고리 카드 */
 .cats{padding:46px 0 10px}
@@ -94,8 +99,9 @@ h2{font-size:30px;margin:6px 0 10px;letter-spacing:-.3px}
 .book b{display:block;margin-top:12px;font-size:16px}
 .book em{font-style:normal;font-size:12.5px;color:var(--coral);font-weight:800}
 .book p{margin:4px 0 0;font-size:13.5px;color:#555}
-.extra{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.chip{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;background:#fff}
+.sub2{font-size:19px;margin:44px 0 6px}
+.books.more{grid-template-columns:repeat(3,1fr);max-width:780px}
+.book .cv.b6{aspect-ratio:128/182}
 
 /* 가격 */
 .price{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -121,7 +127,7 @@ h2{font-size:30px;margin:6px 0 10px;letter-spacing:-.3px}
 
 /* 위치 */
 .loc{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
-.map{min-height:260px;border-radius:12px;background:repeating-linear-gradient(45deg,#f4f4f2,#f4f4f2 12px,#ececea 12px,#ececea 24px);display:flex;align-items:center;justify-content:center;color:#888;font-size:15px;text-align:center}
+.map{min-height:220px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:#555;font-size:15px;text-align:center;padding:24px}
 .info dl{margin:0;font-size:15.5px}
 .info dt{font-weight:800;margin-top:12px}
 .info dd{margin:2px 0 0;color:#444}
@@ -137,6 +143,8 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
 
 /* 휴대폰 */
 @media (max-width:820px){
+  .stack{height:300px;width:100%;max-width:420px;margin:10px auto 0}
+  .books.more{grid-template-columns:repeat(2,1fr)}
   .hero{padding:40px 0}
   .hero .wrap,.classes,.price,.app,.loc,.contact .wrap{grid-template-columns:1fr}
   .hero h1{font-size:30px}
@@ -176,17 +184,17 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
       <a class="btn sub" href="http://pf.kakao.com/_UxkxeNX" target="_blank" rel="noopener">카톡으로 문의</a>
     </div>
   </div>
-  <img src="img/book_photo.jpg" alt="VITA English 교재">
+  <div class="stack"><img src="img/beginner_cover.jpg" alt="Beginner VOL.1"><img src="img/novice_cover.jpg" alt="Novice VOL.2"><img src="img/intermediate_cover.jpg" alt="Intermediate VOL.3"><img src="img/premium_cover.jpg" alt="Premium VOL.4"></div>
 </div></div>
 
 <!-- 카테고리 -->
 <div class="cats"><div class="wrap grid">
   <a class="cat" href="#about"><div class="ic">👋</div><b>소개</b><span>어떤 수업인지</span></a>
   <a class="cat" href="#method"><div class="ic">🗣️</div><b>수업 방식</b><span>그룹반 · 집중회화</span></a>
-  <a class="cat" href="#books"><div class="ic">📚</div><b>교재</b><span>직접 만든 4단계 책</span></a>
+  <a class="cat" href="#books"><div class="ic">📚</div><b>교재</b><span>4단계 교재 + 단어장 · 핸드북</span></a>
   <a class="cat" href="#price"><div class="ic">💳</div><b>가격·시간</b><span>수강료와 수업 시간</span></a>
   <a class="cat" href="#app"><div class="ic">📱</div><b>질문 앱</b><span>집에서 말하기 연습</span></a>
-  <a class="cat" href="#location"><div class="ic">📍</div><b>위치</b><span>사직동</span></a>
+  <a class="cat" href="#location"><div class="ic">📍</div><b>위치</b><span>사직역 3번 출구 1분</span></a>
   <a class="cat" href="#contact"><div class="ic">☎️</div><b>상담</b><span>전화 · 문자 · 카톡</span></a>
   <a class="cat" href="#faq"><div class="ic">❓</div><b>자주 묻는 질문</b><span>처음 오시는 분</span></a>
 </div></div>
@@ -235,15 +243,17 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
   <h2>직접 만든 4단계 교재</h2>
   <p class="lead">책 한 권을 끝내면 다음 레벨로 올라갑니다. Beginner → Novice → Intermediate → Premium 순서입니다.</p>
   <div class="books">
-    <div class="book"><div class="cv"><img src="img/beginner_cover.jpg" alt="Beginner Pattern Book"></div><em>VOL.1</em><b>Beginner</b><p>현재·과거, 기본 질문 만들기</p></div>
-    <div class="book"><div class="cv"><img src="img/novice_cover.jpg" alt="Novice Pattern Book"></div><em>VOL.2</em><b>Novice</b><p>be going to, should, If 등 21개 패턴</p></div>
-    <div class="book"><div class="cv"><img src="img/intermediate_cover.jpg" alt="Intermediate Pattern Book"></div><em>VOL.3</em><b>Intermediate</b><p>현재완료, 가정법 등 실전 패턴</p></div>
-    <div class="book"><div class="cv"><img src="img/premium_cover.jpg" alt="Premium Pattern Book"></div><em>VOL.4</em><b>Premium</b><p>should have p.p 등 고급 패턴 24개</p></div>
+    <div class="book"><div class="cv"><img src="img/beginner_cover.jpg" alt="Beginner Pattern Book"></div><em>VOL.1</em><b>Beginner</b><p>현재·과거, 기본 질문 만들기 등 9개 PART</p></div>
+    <div class="book"><div class="cv"><img src="img/novice_cover.jpg" alt="Novice Pattern Book"></div><em>VOL.2</em><b>Novice</b><p>be going to, should, If 등 21개 PART</p></div>
+    <div class="book"><div class="cv"><img src="img/intermediate_cover.jpg" alt="Intermediate Pattern Book"></div><em>VOL.3</em><b>Intermediate</b><p>현재완료, 가정법 등 23개 PART</p></div>
+    <div class="book"><div class="cv"><img src="img/premium_cover.jpg" alt="Premium Pattern Book"></div><em>VOL.4</em><b>Premium</b><p>should have p.p 등 24개 PART</p></div>
   </div>
-  <div class="extra">
-    <span class="chip">💬 Situation Conversation · 주제별 회화 30개</span>
-    <span class="chip">📗 VOCA 단어장</span>
-    <span class="chip">📘 구동사 핸드북 · 201개</span>
+  <h3 class="sub2">모든 레벨이 같이 쓰는 책</h3>
+  <p class="lead" style="margin-bottom:20px">레벨 교재와 함께 쓰는 단어장 · 핸드북 · 주제별 회화 책입니다.</p>
+  <div class="books more">
+    <div class="book"><div class="cv"><img src="img/voca_cover.jpg" alt="VOCA 단어장"></div><em>ALL LEVELS</em><b>VOCA 단어장</b><p>수업에서 매일 듣는 질문 41개로 배우는 회화 단어 · 표현</p></div>
+    <div class="book"><div class="cv b6"><img src="img/phrasal_cover.jpg" alt="구동사 핸드북"></div><em>ALL LEVELS</em><b>구동사 핸드북</b><p>get up, hang out처럼 회화에서 매일 듣는 구동사와 예문</p></div>
+    <div class="book"><div class="cv"><img src="img/situation_cover.jpg" alt="Situation Conversation"></div><em>ALL LEVELS</em><b>Situation Conversation</b><p>주제 30개로 길게 말해 보는 회화 책</p></div>
   </div>
 </div></section>
 
@@ -254,7 +264,7 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
   <p class="lead">수강료에 공간 이용료가 포함되어 있습니다.</p>
   <div class="price">
     <div class="pc hl"><span class="tag">1/11 개강</span><h3>그룹반</h3>
-      <div class="won">200,000원</div><div class="per">4주 · 주 2회 · 회당 90분 (총 8회)</div>
+      <div class="won">200,000원</div><div class="per">4주 · 주 2회 · 회당 90분 (총 8회)</div><div class="per" style="color:var(--coral);font-weight:700;margin-top:4px">1월 개강반은 첫 달 160,000원</div>
       <ul><li>월·수반 (1/11 시작) · 화·목반 (1/12 시작)</li><li>반별 최대 4명 · 같은 레벨끼리만</li></ul></div>
     <div class="pc"><h3>집중회화</h3>
       <div class="won">280,000원</div><div class="per">1:1 · 4주 · 주 1회 · 회당 2시간 (총 4회)</div>
@@ -284,12 +294,14 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
   <div class="label">LOCATION</div>
   <h2>위치</h2>
   <div class="loc">
-    <div class="map">지도 자리<br>(정확한 주소가 정해지면 넣습니다)</div>
+    <div class="map"><div><b style="font-size:17px;color:#333">부산 동래구 석사로 42-1, 2층</b><br>사직역 3번 출구에서 걸어서 1분 (약 170m)<div class="btns" style="justify-content:center;margin-top:16px"><a class="btn main" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%84%9D%EC%82%AC%EB%A1%9C%2042-1" target="_blank" rel="noopener">네이버 지도</a><a class="btn sub" href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%84%9D%EC%82%AC%EB%A1%9C%2042-1" target="_blank" rel="noopener">카카오맵</a></div></div></div>
     <div class="info"><dl>
-      <dt>장소</dt><dd>부산 동래구 사직동 공유오피스 회의실 (상세 주소 추가 예정)</dd>
-      <dt>가까운 역</dt><dd>3호선 사직역 (추가 예정)</dd>
-      <dt>주차</dt><dd>추가 예정</dd>
+      <dt>주소</dt><dd>부산 동래구 석사로 42-1, 2층 (건물 안 회의실에서 수업)</dd>
+      <dt>지하철</dt><dd>3호선 사직역 3번 출구로 나와서 쭉 걷다가 CU편의점에서 꺾으면 보여요</dd>
+      <dt>버스</dt><dd>사직1치안센터, 사직역 정류장 하차</dd>
+      <dt>주차</dt><dd>건물 주차가 어려워 대중교통 이용을 권해 드려요</dd>
       <dt>수업 시간</dt><dd>그룹반 낮 2:00 – 3:30 · 저녁 6:30 – 8:00 (월–목) · 집중회화는 상담 후 정함</dd>
+      <dt>방문 상담</dt><dd><b>예약제</b>예요. 수업 시간에만 회의실을 쓰고 있어서, 먼저 전화나 카톡으로 문의해 주시면 날짜를 안내해 드려요.</dd>
     </dl></div>
   </div>
 </div></section>
@@ -311,7 +323,7 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
     <div class="label">CONTACT</div>
     <h2>상담 · 신청</h2>
     <a class="tel" href="tel:010-7744-3821">☎ 010-7744-3821</a>
-    <p>받지 못하면 문자를 남겨 주세요. 수업 끝나고 연락드릴게요.<br>카톡 채널 · 당근 채팅으로도 문의할 수 있어요.</p>
+    <p>받지 못하면 문자를 남겨 주세요. 수업 끝나고 연락드릴게요.<br>카톡 채널 · 당근 채팅으로도 문의할 수 있어요.<br><b style="color:#fff">방문 상담은 예약제</b>예요. 먼저 연락 주시면 날짜를 안내해 드려요.</p>
   </div>
   <div class="btns"><a class="btn main" href="tel:010-7744-3821">전화하기</a><a class="btn sub" href="http://pf.kakao.com/_UxkxeNX" target="_blank" rel="noopener">카톡 문의</a></div>
 </div></section>
