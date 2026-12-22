@@ -124,6 +124,11 @@ h2{font-size:30px;margin:6px 0 10px;letter-spacing:-.3px}
 .phone .q{font-size:19px;font-weight:700;margin:10px 0 18px;line-height:1.4}
 .phone .bt{background:var(--coral);color:#fff;text-align:center;border-radius:10px;padding:10px;font-weight:700;font-size:14px}
 .app ul{padding-left:18px;font-size:15.5px;color:#444}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.shot{margin:0;text-align:center}
+.shot img{width:100%;max-width:230px;border:8px solid #222;border-radius:26px;box-shadow:0 14px 30px rgba(0,0,0,.15);display:block;margin:0 auto;aspect-ratio:9/16;object-fit:cover;object-position:top;background:#fff}
+.shot figcaption{font-size:13px;color:#666;margin-top:8px}
+.app .note{font-size:13px;color:#777;margin-top:10px}
 
 /* 위치 */
 .loc{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
@@ -193,7 +198,7 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
   <a class="cat" href="#method"><div class="ic">🗣️</div><b>수업 방식</b><span>그룹반 · 집중회화</span></a>
   <a class="cat" href="#books"><div class="ic">📚</div><b>교재</b><span>4단계 교재 + 단어장 · 핸드북</span></a>
   <a class="cat" href="#price"><div class="ic">💳</div><b>가격·시간</b><span>수강료와 수업 시간</span></a>
-  <a class="cat" href="#app"><div class="ic">📱</div><b>질문 앱</b><span>집에서 말하기 연습</span></a>
+  <a class="cat" href="#app"><div class="ic">📱</div><b>질문 앱</b><span>1분 말하기 AI 분석</span></a>
   <a class="cat" href="#location"><div class="ic">📍</div><b>위치</b><span>사직역 3번 출구 1분</span></a>
   <a class="cat" href="#contact"><div class="ic">☎️</div><b>상담</b><span>전화 · 문자 · 카톡</span></a>
   <a class="cat" href="#faq"><div class="ic">❓</div><b>자주 묻는 질문</b><span>처음 오시는 분</span></a>
@@ -230,7 +235,7 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
     <h3>숙제는 이렇게 확인해요</h3>
     <div class="hwg">
       <div><b>✍️ 쓰기 숙제</b><p>1회차 수업 뒤 · 패턴 문장 8개 영작 + 내 이야기로 문장 3개</p></div>
-      <div><b>🎙️ 말하기 숙제</b><p>2회차 수업 뒤 · Questions 중 3개를 골라 대답을 녹음 (질문당 30초–1분)</p></div>
+      <div><b>🎙️ 말하기 숙제</b><p>2회차 수업 뒤 · 질문 앱에서 🎤 1분 말하기 (AI가 패턴·시제를 바로 분석)</p></div>
       <div><b>🤖 AI 검토</b><p>숙제 문장을 VITA 표현 나눔 사이트에 올리면 AI가 바로 맞는지 확인하고 고칠 점을 알려 줘요</p></div>
       <div><b>🔁 수업에서 교정</b><p>숙제 문장을 짝과 묻고 답하고, 자주 틀린 문장은 선생님이 그날 다 같이 고쳐 드려요</p></div>
     </div>
@@ -277,16 +282,21 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
 <section class="sec" id="app"><div class="wrap app">
   <div>
     <div class="label">PRACTICE APP</div>
-    <h2>집에서도 말하기 연습, 랜덤 질문 앱</h2>
+    <h2>집에서 1분 말하면, AI가 바로 분석해 줘요</h2>
     <ul>
-      <li>내 레벨을 고르면 영어 질문이 하나씩 나옵니다</li>
-      <li>교재 PART별 패턴으로도 연습할 수 있어요</li>
-      <li>휴대폰 홈 화면에 추가해서 앱처럼 쓸 수 있어요</li>
-      <li>수강생은 💬 표현 나눔 탭에서 내가 만든 예문을 올리고 AI 검토를 받아요</li>
+      <li>내 레벨과 배운 PART를 고르면 질문과 <b>꼭 써야 할 패턴</b>이 나와요</li>
+      <li>🎤 버튼을 누르고 1분 동안 영어로 대답하면 끝</li>
+      <li>AI가 <b>배운 패턴을 썼는지</b>, 시제, 고칠 문장, 예시 답까지 바로 알려 줘요</li>
+      <li>작은 실수보다 <b>끊지 않고 길게 말하기</b>에 맞춰 피드백해요</li>
+      <li>수강생은 💬 표현 나눔 탭에서 내가 만든 예문을 올리고 AI 검토도 받아요</li>
     </ul>
+    <p class="note">녹음은 분석에만 쓰고 저장하지 않아요. 1분 말하기는 수강생 전용이고, 헷갈리는 부분은 수업에서 선생님이 직접 봐 드려요.</p>
     <div class="btns"><a class="btn main" href="https://dudgn3821-netizen.github.io/vita-question/" target="_blank" rel="noopener">질문 앱 열어 보기 →</a></div>
   </div>
-  <div class="phone"><div class="lv">NOVICE · 랜덤 질문</div><div class="q">What are you going to do this weekend?</div><div class="bt">다음 질문</div></div>
+  <div class="shots">
+    <figure class="shot"><img src="img/speak_question.webp" alt="질문 앱 화면: Do you cook on weekends? 질문과 필수 패턴 used to, be going to, have to" loading="lazy"><figcaption>① 질문과 꼭 쓸 패턴</figcaption></figure>
+    <figure class="shot"><img src="img/speak_result.webp" alt="1분 말하기 AI 분석 결과: 60초 116단어, 총평, 패턴 사용 체크" loading="lazy"><figcaption>② 1분 말하고 받은 AI 분석</figcaption></figure>
+  </div>
 </div></section>
 
 <!-- 위치 -->
