@@ -131,6 +131,11 @@ h2{font-size:30px;margin:6px 0 10px;letter-spacing:-.3px}
 .app .note{font-size:13px;color:#777;margin-top:10px}
 
 /* 위치 */
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 20px}
+.photos figure,.inside{margin:0}
+.photos img,.inside img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.photos figcaption,.inside figcaption{font-size:14px;color:var(--gray);margin-top:8px;text-align:center}
+.inside{max-width:640px;margin:32px auto 0}
 .loc{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
 .map{min-height:220px;border-radius:12px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:#555;font-size:15px;text-align:center;padding:24px}
 .info dl{margin:0;font-size:15.5px}
@@ -260,6 +265,7 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
     <div class="book"><div class="cv b6"><img src="img/phrasal_cover.jpg" alt="구동사 핸드북"></div><em>ALL LEVELS</em><b>구동사 핸드북</b><p>get up, hang out처럼 회화에서 매일 듣는 구동사와 예문</p></div>
     <div class="book"><div class="cv"><img src="img/situation_cover.jpg" alt="Situation Conversation"></div><em>ALL LEVELS</em><b>Situation Conversation</b><p>주제 30개로 길게 말해 보는 회화 책</p></div>
   </div>
+  <figure class="inside"><img src="img/voca_open.jpg" alt="VOCA 단어장을 펼친 모습" width="1200" height="792" loading="lazy"><figcaption>VOCA 단어장 안쪽</figcaption></figure>
 </div></section>
 
 <!-- 가격·시간 -->
@@ -303,6 +309,10 @@ footer{padding:22px 0;font-size:13px;color:#888;text-align:center}
 <section class="sec alt" id="location"><div class="wrap">
   <div class="label">LOCATION</div>
   <h2>위치</h2>
+  <div class="photos">
+    <figure><img src="img/room_books.jpg" alt="수업하는 회의실 테이블 위에 놓인 VITA 교재들" width="1200" height="900" loading="lazy"><figcaption>직접 만든 VITA 교재로 수업해요</figcaption></figure>
+    <figure><img src="img/room_class.jpg" alt="자리마다 교재가 펼쳐진 회의실" width="1200" height="900" loading="lazy"><figcaption>최대 4명이 둘러앉아 말하는 회의실</figcaption></figure>
+  </div>
   <div class="loc">
     <div class="map"><div><b style="font-size:17px;color:#333">부산 동래구 석사로 42-1, 2층</b><br>사직역 3번 출구에서 걸어서 1분 (약 170m)<div class="btns" style="justify-content:center;margin-top:16px"><a class="btn main" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%84%9D%EC%82%AC%EB%A1%9C%2042-1" target="_blank" rel="noopener">네이버 지도</a><a class="btn sub" href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EB%8F%99%EB%9E%98%EA%B5%AC%20%EC%84%9D%EC%82%AC%EB%A1%9C%2042-1" target="_blank" rel="noopener">카카오맵</a></div></div></div>
     <div class="info"><dl>
